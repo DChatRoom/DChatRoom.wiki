@@ -5,4 +5,4 @@ Linuxサーバー構築標準教科書でLPIC202試験全範囲の基礎部分�
 
 [ユーザー認証によるアクセス制限（データベース認証）](http://www.atmarkit.co.jp/ait/articles/0112/07/news002.html)
 
-[第4章では、BIND DNSサーバとWindows DNSサーバの適切な設定に関して](http://www.ipa.go.jp/security/vuln/DNS_security.html)
+[第4章 BIND DNSサーバとWindows DNSサーバの適切な設定に関して](http://www.ipa.go.jp/security/vuln/DNS_security.html)
