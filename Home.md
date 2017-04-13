@@ -27,3 +27,7 @@ Linuxサーバー構築標準教科書でLPIC202試験全範囲の基礎部分�
 
 ## DNS
 [第4章 BIND DNSサーバとWindows DNSサーバの適切な設定に関して](http://www.ipa.go.jp/security/vuln/DNS_security.html)
+
+## メールサーバー
+教科書にはPostfixでの設定方法が記載されていないため、一応載せてます。
+[Postfix設定方法](https://blog.apar.jp/linux/678/)
