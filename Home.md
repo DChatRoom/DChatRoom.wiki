@@ -23,6 +23,7 @@ Linuxサーバー構築標準教科書でLPIC202試験全範囲の基礎部分�
 ## Webサーバー(Apache)
 [ユーザー認証によるアクセス制限（データベース認証）](http://www.atmarkit.co.jp/ait/articles/0112/07/news002.html)
 
+試験範囲には含まれない内容です。
 [Apache インストール後に必要な８つの変更点](http://www.rem-system.com/apache-security01/#Apache)
 
 ## DNS
